@@ -54,3 +54,30 @@ topic: Valuation
 front: In a DCF, which definition of cash flow is usually used, and why?
 back: **Unlevered free cash flow (UFCF):** the cash available to *all* capital providers (lenders and shareholders), before interest payments.
 It's discounted at the **WACC**, which blends the cost of debt and equity, so the result is the **enterprise value**. It ignores how the company is financed.
+
+===
+
+id: ib-accounts-receivable
+topic: Working capital
+front: What is accounts receivable (AR) and how is it projected?
+back: An **asset**: money customers owe us for products or services already delivered.
+$$AR = \text{Revenue} \times \frac{\text{Days AR}}{365}$$
+Days AR is how many days, on average, customers take to pay.
+
+===
+
+id: ib-inventory
+topic: Working capital
+front: What is inventory and how is it projected?
+back: An **asset**: products we are trying to sell.
+$$\text{Inventory} = \text{COGS} \times \frac{\text{Days Inventory}}{365}$$
+Days Inventory is how many days, on average, products sit before being sold.
+
+===
+
+id: ib-accounts-payable
+topic: Working capital
+front: What is accounts payable (AP) and how is it projected?
+back: A **liability**: money we owe suppliers for products or services bought on credit.
+$$AP = \text{COGS} \times \frac{\text{Days AP}}{365}$$
+Days AP is how many days, on average, we take to pay suppliers.
