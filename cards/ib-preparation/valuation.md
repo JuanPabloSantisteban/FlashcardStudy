@@ -43,6 +43,14 @@ The three add up to the net change in cash for the period.
 
 id: ib-free-cash-flow
 topic: Valuation
-front: What is free cash flow (FCF) and how is it calculated?
-back: $$FCF = EBITDA - \text{Capex} - \text{Taxes on EBIT} - \Delta NWC$$
+front: What is unlevered free cash flow (UFCF) and how is it calculated?
+back: $$UFCF = EBITDA - \text{Capex} - \text{Taxes on EBIT} - \Delta NWC$$
 The cash the business generates for all investors (lenders and shareholders) after paying for its assets and working capital. Taxes are on EBIT because this is before interest. This is the cash flow a DCF discounts.
+
+===
+
+id: ib-dcf-cash-flow-definition
+topic: Valuation
+front: In a DCF, which definition of cash flow is usually used, and why?
+back: **Unlevered free cash flow (UFCF):** the cash available to *all* capital providers (lenders and shareholders), before interest payments.
+It's discounted at the **WACC**, which blends the cost of debt and equity, so the result is the **enterprise value**. It ignores how the company is financed.
