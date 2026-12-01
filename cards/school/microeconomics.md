@@ -30,3 +30,14 @@ back: $$\begin{aligned}
 \Rightarrow\ & \frac{p_x}{x}\frac{\partial x^*}{\partial p_x} = \frac{p_x}{x}\frac{\partial x^H}{\partial p_x} - \frac{p_x x^o}{I}\cdot\frac{I}{x}\frac{\partial x^*}{\partial I} \\
 \Rightarrow\ & \varepsilon_x = \varepsilon_x^H - s_x^o\,\eta_x^I
 \end{aligned}$$
+
+===
+
+id: micro-slutsky-elasticity-terms
+topic: Consumer theory
+front: In the Slutsky elasticity equation $\varepsilon_x = \varepsilon_x^H - s_x^o\,\eta_x^I$, what does each term stand for?
+back:
+- $\varepsilon_x = \dfrac{p_x}{x}\dfrac{\partial x^*}{\partial p_x}$: the **Marshallian (uncompensated) price elasticity**. The % change in demand for $x$ when $p_x$ rises 1%, holding income fixed.
+- $\varepsilon_x^H = \dfrac{p_x}{x}\dfrac{\partial x^H}{\partial p_x}$: the **Hicksian (compensated) price elasticity**. The same response, holding utility fixed: the pure substitution effect.
+- $s_x^o = \dfrac{p_x x^o}{I}$: the **budget share** of $x$, the fraction of income spent on $x$.
+- $\eta_x^I = \dfrac{I}{x}\dfrac{\partial x^*}{\partial I}$: the **income elasticity** of $x$. The % change in demand for $x$ when income rises 1%.
