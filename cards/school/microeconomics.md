@@ -41,3 +41,14 @@ back:
 - $\varepsilon_x^H = \dfrac{p_x}{x}\dfrac{\partial x^H}{\partial p_x}$: the **Hicksian (compensated) price elasticity**. The same response, holding utility fixed: the pure substitution effect.
 - $s_x^o = \dfrac{p_x x^o}{I}$: the **budget share** of $x$, the fraction of income spent on $x$.
 - $\eta_x^I = \dfrac{I}{x}\dfrac{\partial x^*}{\partial I}$: the **income elasticity** of $x$. The % change in demand for $x$ when income rises 1%.
+
+===
+
+id: micro-slutsky-graphical-decomposition
+topic: Consumer theory
+front: When $p_x$ rises, how can the total change in demand for $x$ be decomposed (graphically)?
+back: $$\Delta x = \Delta x^H + \Delta x^I = (x^* - x^o) + (x^1 - x^*)$$
+- **Substitution effect** $(x^* - x^o)$: the move along the original indifference curve $U^o$ to the point tangent to the new, steeper price line. Always $\leq 0$.
+- **Income effect** $(x^1 - x^*)$: the move along the income expansion path from $x^*$ to the new choice $x^1$, due to lower purchasing power. $\leq 0$ for a normal good.
+
+$x^o$ is the original choice, $x^1$ the new choice, and $x^*$ the intermediate (Hicksian) point.
