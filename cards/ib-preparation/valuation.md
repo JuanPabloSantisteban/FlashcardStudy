@@ -81,3 +81,10 @@ front: What is accounts payable (AP) and how is it projected?
 back: A **liability**: money we owe suppliers for products or services bought on credit.
 $$AP = \text{COGS} \times \frac{\text{Days AP}}{365}$$
 Days AP is how many days, on average, we take to pay suppliers.
+
+===
+
+id: ib-beta
+topic: Valuation
+front: What does beta ($\beta$) measure?
+back: How much an asset's return moves with the market.
