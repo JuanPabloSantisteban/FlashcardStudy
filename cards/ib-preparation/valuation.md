@@ -88,3 +88,11 @@ id: ib-beta
 topic: Valuation
 front: What does beta ($\beta$) measure?
 back: How much an asset's return moves with the market.
+
+===
+
+id: ib-enterprise-vs-equity-value
+topic: Valuation
+front: What is the difference between enterprise value and equity value?
+back: **Enterprise value** is the value of the core business to all capital providers (debt and equity). **Equity value** is the value to shareholders only.
+$$EV = \text{Equity value} + \text{Debt} + \text{Preferred stock} + \text{Non-controlling interest} - \text{Cash}$$
