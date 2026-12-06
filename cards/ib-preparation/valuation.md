@@ -96,3 +96,18 @@ topic: Valuation
 front: What is the difference between enterprise value and equity value?
 back: **Enterprise value** is the value of the core business to all capital providers (debt and equity). **Equity value** is the value to shareholders only.
 $$EV = \text{Equity value} + \text{Debt} + \text{Preferred stock} + \text{Non-controlling interest} - \text{Cash}$$
+
+===
+
+id: ib-comps-pros-cons
+topic: Valuation
+front: What are the pros and cons of comparable companies analysis?
+back: **Pros**
+- Easiest valuation to compute.
+- Based on actual data and market valuations.
+- Multiples are intuitive.
+
+**Cons**
+- Relies on public stock prices, which swing with the market cycle and interest rates.
+- Unique companies may have no good peers (e.g. new industries).
+- Sensitive to outliers.
