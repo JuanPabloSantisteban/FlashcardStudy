@@ -118,3 +118,17 @@ id: ib-accretive-vs-dilutive
 topic: M&A
 front: What is the difference between an accretive and a dilutive transaction?
 back: An **accretive** transaction increases the acquiring company's earnings per share (EPS) compared with what EPS would have been without the deal. A **dilutive** transaction lowers EPS.
+
+===
+
+id: ib-precedent-transactions-pros-cons
+topic: Valuation
+front: What are the pros and cons of precedent transactions analysis?
+back: **Pros**
+- Based on actual data and previous valuations.
+- Shows what a buyer is actually willing to pay for a business.
+
+**Cons**
+- Reflects past market conditions (e.g. periods of high multiples), so it's less useful for cyclical industries.
+- Relevant transactions can be harder to find than comparable public companies.
+- Includes a control premium, which doesn't fit every kind of valuation.
