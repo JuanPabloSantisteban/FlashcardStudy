@@ -111,3 +111,10 @@ back: **Pros**
 - Relies on public stock prices, which swing with the market cycle and interest rates.
 - Unique companies may have no good peers (e.g. new industries).
 - Sensitive to outliers.
+
+===
+
+id: ib-accretive-vs-dilutive
+topic: M&A
+front: What is the difference between an accretive and a dilutive transaction?
+back: An **accretive** transaction increases the acquiring company's earnings per share (EPS) compared with what EPS would have been without the deal. A **dilutive** transaction lowers EPS.
