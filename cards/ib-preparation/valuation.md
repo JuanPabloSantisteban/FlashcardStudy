@@ -132,3 +132,510 @@ back: **Pros**
 - Reflects past market conditions (e.g. periods of high multiples), so it's less useful for cyclical industries.
 - Relevant transactions can be harder to find than comparable public companies.
 - Includes a control premium, which doesn't fit every kind of valuation.
+
+===
+
+id: ib-income-statement-purpose
+topic: Accounting
+front: What does the income statement show?
+back: A company's revenue and expenses over a period of time, ending in net income.
+
+===
+
+id: ib-cash-flow-statement-purpose
+topic: Accounting
+front: What is the purpose of the cash flow statement?
+back: To track all cash inflows and outflows over a period, showing how the company's cash really changed.
+
+===
+
+id: ib-cogs
+topic: Accounting
+front: What is cost of goods sold (COGS)?
+back: The direct costs of producing what the company sells, such as materials and labor.
+
+===
+
+id: ib-operating-expenses
+topic: Accounting
+front: What are the main types of operating expenses?
+back:
+- **Sales & marketing (S&M):** commissions, ads
+- **General & administrative (G&A):** rent, utilities, insurance, legal
+- **Research & development (R&D):** designing products
+- **Stock-based compensation (SBC):** shares issued to employees
+
+===
+
+id: ib-net-income-to-cfo
+topic: Accounting
+front: How do you get from net income to cash flow from operations?
+back: $$\begin{aligned} CFO = {} & \text{Net income} + \text{D\&A} \\ & + \text{Stock-based comp.} - \Delta NWC \end{aligned}$$
+Add back expenses that used no cash, then adjust for cash tied up in or released from working capital.
+
+===
+
+id: ib-assets-liabilities-cash-rule
+topic: Accounting
+front: How do changes in assets and liabilities affect cash?
+back:
+- **Asset (other than cash) up:** cash down. **Asset down:** cash up.
+- **Liability up:** cash up. **Liability down:** cash down.
+
+===
+
+id: ib-working-capital-accounts
+topic: Working capital
+front: Which accounts drive changes in working capital?
+back:
+- **Assets:** accounts receivable, inventory, prepaid expenses
+- **Liabilities:** accounts payable, accrued liabilities, deferred revenue
+
+===
+
+id: ib-cash-flow-investing-items
+topic: Accounting
+front: What goes into cash flow from investing?
+back: **Cash out**
+- Capex
+- Acquisitions
+
+**Cash in**
+- Sales of PP&E
+- Sales of investments
+
+===
+
+id: ib-cash-flow-financing-items
+topic: Accounting
+front: What goes into cash flow from financing?
+back: **Cash in**
+- Debt issued
+- Shares issued
+
+**Cash out**
+- Debt repaid
+- Share buybacks
+- Dividends paid
+
+===
+
+id: ib-non-cash-expense
+topic: Accounting
+front: What is a non-cash expense?
+back: An expense that lowers reported profit without a cash outflow in that period, such as D&A or stock-based compensation.
+
+===
+
+id: ib-ebitda-vs-net-income-claims
+topic: Accounting
+front: Who has a claim on EBITDA, and who has a claim on net income?
+back:
+- **EBITDA:** both debt and equity holders, because it is before interest.
+- **Net income:** equity holders only.
+
+===
+
+id: ib-net-income-limits
+topic: Valuation
+front: Why is net income less useful in valuation?
+back:
+- It isn't cash flow, which is what investors care about most.
+- It is easily affected by accounting and financing choices.
+
+===
+
+id: ib-growth-vs-maintenance-capex
+topic: Accounting
+front: What is the difference between growth capex and maintenance capex?
+back: **Growth capex** expands a company's capacity. **Maintenance capex** sustains its current capacity.
+
+===
+
+id: ib-accretion-dilution-purpose
+topic: M&A
+front: What question does an accretion/dilution analysis answer?
+back: Whether a deal will raise or lower the acquirer's EPS, by comparing pro forma EPS with the acquirer's standalone EPS.
+
+===
+
+id: ib-pro-forma-financials
+topic: M&A
+front: What are pro forma financials?
+back: Financials adjusted for assumptions, such as a deal having already happened.
+
+===
+
+id: ib-merger-model
+topic: M&A
+front: What is a merger model?
+back: A more detailed accretion/dilution analysis that combines both companies' financials and the deal's financing.
+
+===
+
+id: ib-pro-forma-eps
+topic: M&A
+front: How do you calculate pro forma EPS?
+back: $$\text{EPS} = \frac{E_A + E_T - \text{After-tax financing costs}}{S_A + S_{new}}$$
+Combined profit after paying for the deal, spread over all shares after the deal.
+
+$E_A, E_T$: acquirer and target earnings. $S_A$: acquirer shares. $S_{new}$: new shares issued.
+
+===
+
+id: ib-target-eps-irrelevant
+topic: M&A
+front: Why don't we care about the target's EPS in accretion/dilution?
+back: The target's shares disappear in the deal. They only help set the purchase price.
+
+===
+
+id: ib-financing-sources-eps-effect
+topic: M&A
+front: How does each source of acquisition financing affect EPS?
+back:
+- **Cash:** loses the interest that cash was earning.
+- **Debt:** adds interest expense, partly offset by the tax shield.
+- **Equity:** increases the share count.
+
+===
+
+id: ib-debt-financing-pros-cons
+topic: M&A
+front: What are the pros and cons of financing an acquisition with debt?
+back: **Pros**
+- Cheaper than equity, because lenders are paid first and interest is tax-deductible.
+
+**Cons**
+- Raises bankruptcy risk.
+- Interest lowers earnings.
+
+===
+
+id: ib-stock-financing-pros-cons
+topic: M&A
+front: What are the pros and cons of financing an acquisition with stock?
+back: **Pros**
+- No interest or repayment.
+- Attractive when the acquirer's share price is high.
+
+**Cons**
+- Usually more expensive than debt.
+- Increases the share count.
+
+===
+
+id: ib-debt-equity-mix-choice
+topic: M&A
+front: How do acquirers often choose between debt and equity?
+back: They use as much of the cheaper debt as they can, then fund the rest with equity.
+
+===
+
+id: ib-all-stock-pe-rule
+topic: M&A
+front: In an all-stock deal, how do P/E multiples tell you if it is accretive?
+back:
+- **Acquirer P/E > Target P/E:** accretive
+- **Acquirer P/E < Target P/E:** dilutive
+
+The target's P/E is at the purchase price.
+
+===
+
+id: ib-all-stock-eps-example
+topic: M&A
+front: An acquirer earns \$250 with 50 shares. It issues 10 shares to buy a target earning \$110. Is the deal accretive?
+back: **Yes, 20% accretive.**
+$$\frac{250}{50} = 5 \;\rightarrow\; \frac{250 + 110}{50 + 10} = 6$$
+EPS rises from \$5 to \$6.
+
+===
+
+id: ib-earnings-yield
+topic: Valuation
+front: What is earnings yield?
+back: $$\text{Earnings yield} = \frac{1}{P/E}$$
+What you earn for each dollar of price paid.
+
+===
+
+id: ib-implied-cost-of-financing
+topic: M&A
+front: What is the implied cost of cash, debt and stock in an acquisition?
+back:
+- **Cash:** after-tax interest you give up
+- **Debt:** after-tax interest rate
+- **Stock:** acquirer's earnings yield, $\frac{1}{P/E}$
+
+===
+
+id: ib-weighted-cost-vs-yield
+topic: M&A
+front: How can you quickly estimate whether a deal with mixed financing is accretive?
+back: Compare the weighted after-tax cost of financing with the target's earnings yield.
+- **Yield > cost:** accretive
+- **Yield < cost:** dilutive
+
+===
+
+id: ib-weighted-cost-example
+topic: M&A
+front: A target trades at a 12.5x P/E. Financing is 25% cash (1%), 25% debt (10%) and 50% stock (15%), all after tax. Accretive or dilutive?
+back: **Dilutive:** the cost is above the yield.
+$$\text{Cost} = 0.25\% + 2.5\% + 7.5\% = 10.25\%$$
+$$\text{Yield} = \frac{1}{12.5} = 8\%$$
+
+===
+
+id: ib-earnings-yield-vs-cost-of-debt
+topic: M&A
+front: Why can you compare a target's earnings yield with the cost of debt?
+back: The yield is what you earn per dollar spent. The after-tax cost of debt is what you pay per dollar borrowed.
+
+===
+
+id: ib-all-debt-deal-example
+topic: M&A
+front: You buy a \$100M company at a 20x P/E, all with 6% debt and a 30% tax rate. How do earnings change?
+back: **They rise by \$0.8M.**
+- **You earn:** 1/20 = 5%, or \$5M
+- **You pay:** 6% × (1 − 30%) = 4.2%, or \$4.2M
+
+===
+
+id: ib-pro-forma-ev-market-cap
+topic: M&A
+front: Before synergies, what happens to enterprise value and market cap when two companies combine?
+back:
+- **Pro forma EV** = Acquirer EV + Target EV
+- **Pro forma market cap** is below the sum of both if any cash or debt is used.
+
+===
+
+id: ib-financing-effect-ev-vs-pe
+topic: Valuation
+front: How does the choice of financing affect enterprise value compared with P/E?
+back: Enterprise value is largely unaffected. Net income and P/E change with the financing mix.
+
+===
+
+id: ib-synergies
+topic: M&A
+front: What are synergies?
+back: Extra value from combining companies, through higher revenue or lower costs.
+
+===
+
+id: ib-revenue-synergies
+topic: M&A
+front: What are common revenue synergies?
+back: Cross-selling and raising prices.
+
+===
+
+id: ib-cost-synergies
+topic: M&A
+front: Where do cost synergies usually come from?
+back:
+- **SG&A:** combining IT departments, fewer executives
+- **COGS:** supply chain efficiencies
+- **Sales & marketing:** no longer spending to compete with each other
+- **R&D:** removing duplicate work
+- **Interest:** better financing terms
+
+===
+
+id: ib-why-dilutive-deal
+topic: M&A
+front: Why might a company do a deal that is dilutive at first?
+back: It can still make strategic sense, for example if synergies make it accretive later.
+
+===
+
+id: ib-pro-forma-share-price
+topic: M&A
+front: How do you estimate the pro forma share price after a deal?
+back: $$\begin{aligned} \text{Market cap} &= \text{Earnings}_{PF} \times P/E_{PF} \\ \text{Share price} &= \frac{\text{Market cap}}{\text{Pro forma shares}} \end{aligned}$$
+Value the pro forma ($PF$) earnings, after synergies, at the pro forma P/E, then divide by the shares after the deal.
+
+===
+
+id: ib-lbo-definition
+topic: LBO
+front: What is a leveraged buyout (LBO)?
+back: Buying a company mostly with debt, then using the target's cash flow to repay it.
+
+===
+
+id: ib-lbo-analysis-purpose
+topic: LBO
+front: What does an LBO analysis project?
+back: The return on a potential investment, usually as IRR and multiple of money.
+
+===
+
+id: ib-lbo-model-steps
+topic: LBO
+front: What are the main steps to build an LBO model?
+back:
+1. Set transaction assumptions: purchase price, and debt and equity mix.
+2. Forecast the income statement and cash flow.
+3. Calculate debt paydown and returns.
+
+===
+
+id: ib-lbo-return-drivers
+topic: LBO
+front: What are the three key drivers of LBO returns?
+back: EBITDA growth, debt paydown and multiple expansion.
+
+===
+
+id: ib-lbo-grow-ebitda
+topic: LBO
+front: How can a buyer grow EBITDA in an LBO?
+back: Grow revenue, cut costs and make accretive acquisitions.
+
+===
+
+id: ib-lbo-debt-paydown
+topic: LBO
+front: What supports debt paydown in an LBO?
+back: Consistent cash flow, and refinancing at cheaper rates.
+
+===
+
+id: ib-multiple-expansion
+topic: LBO
+front: What is multiple expansion, and how is it achieved?
+back: Selling at a higher multiple than you paid. It comes from building a higher-quality business or moving into markets with higher valuations, and is the hardest driver to achieve.
+
+===
+
+id: ib-lbo-sources
+topic: LBO
+front: What are the sources of funds in an LBO?
+back:
+- **Debt:** bank debt, notes and bonds (typically riskier for lenders in that order)
+- **Equity:** common equity, preferred stock and options
+
+===
+
+id: ib-lbo-uses
+topic: LBO
+front: What are the uses of funds in an LBO?
+back:
+- Buying the existing owners' equity, including a premium
+- Refinancing existing debt
+- Cash to the balance sheet
+- Transaction fees
+
+===
+
+id: ib-lbo-existing-capital-structure
+topic: LBO
+front: Why doesn't the target's existing capital structure affect LBO returns?
+back: The deal replaces it: the old equity is bought out and the old debt is refinanced.
+
+===
+
+id: ib-irr
+topic: LBO
+front: What is the internal rate of return (IRR)?
+back: The annual rate at which an investment compounds.
+
+===
+
+id: ib-irr-drivers
+topic: LBO
+front: What increases IRR?
+back: Receiving cash flows earlier and receiving larger cash flows. IRR is very sensitive to timing.
+
+===
+
+id: ib-multiple-of-money
+topic: LBO
+front: What is multiple of money (MoM)?
+back: $$MoM = \frac{\text{Total proceeds}}{\text{Total investment}}$$
+How many times you get your money back.
+
+===
+
+id: ib-irr-vs-mom
+topic: LBO
+front: What is the key difference between IRR and MoM?
+back: IRR accounts for when cash is received. MoM ignores the time value of money.
+
+===
+
+id: ib-rule-of-72
+topic: LBO
+front: What is the Rule of 72?
+back: $$\text{Years to double} \approx \frac{72}{\text{annual rate (in \%)}}$$
+At 5%, money doubles in about 14 years. You can also find the rate: 72 ÷ years.
+
+===
+
+id: ib-rule-of-114-144
+topic: LBO
+front: What are the equivalent rules for tripling and quadrupling money?
+back:
+- **Tripling:** years ≈ 114 ÷ rate
+- **Quadrupling:** years ≈ 144 ÷ rate
+
+===
+
+id: ib-good-company-vs-investment
+topic: Interview questions
+front: What is the difference between a good company and a good investment?
+back: A **good company** generates substantial free cash flow over the long term. A **good investment** is one you can buy at a reasonable price.
+
+===
+
+id: ib-explain-business-model
+topic: Interview questions
+front: How do you explain a company's business model in under 30 seconds?
+back:
+- What it sells
+- Where it sits in the value chain
+- Why customers need it
+- What it does to get paid
+
+===
+
+id: ib-stock-pitch-goal
+topic: Interview questions
+front: What is the goal of a stock pitch?
+back: To persuade someone that a stock is a good investment.
+
+===
+
+id: ib-market-questions
+topic: Interview questions
+front: How should you approach market questions, and what are typical ones?
+back: Answer in 45–75 seconds. There is no perfect answer.
+- Where is the stock market going next year?
+- What industry trend have you been following?
+- Which two companies should merge?
+
+===
+
+id: ib-deal-questions
+topic: Interview questions
+front: What deals should you be ready to discuss?
+back:
+- An M&A deal in the news
+- An IPO or capital raise
+- A deal the interviewer's group has done
+
+===
+
+id: ib-brain-teaser-types
+topic: Interview questions
+front: What are the four types of brain teasers?
+back:
+- **Finance:** finance knowledge in unusual situations
+- **Estimation:** similar to consulting questions
+- **Open-ended:** creativity, such as being stranded on a desert island
+- **Normal:** logic, with no finance needed
