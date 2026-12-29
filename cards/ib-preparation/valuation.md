@@ -164,6 +164,7 @@ back:
 - **General & administrative (G&A):** rent, utilities, insurance, legal
 - **Research & development (R&D):** designing products
 - **Stock-based compensation (SBC):** shares issued to employees
+- **Depreciation & amortization (D&A):** spreading the cost of long-term assets, such as equipment, over their useful life
 
 ===
 
