@@ -604,13 +604,6 @@ back:
 
 ===
 
-id: ib-stock-pitch-goal
-topic: Interview questions
-front: What is the goal of a stock pitch?
-back: To persuade someone that a stock is a good investment.
-
-===
-
 id: ib-market-questions
 topic: Interview questions
 front: How should you approach market questions, and what are typical ones?
@@ -618,13 +611,3 @@ back: Answer in 45–75 seconds. There is no perfect answer.
 - Where is the stock market going next year?
 - What industry trend have you been following?
 - Which two companies should merge?
-
-===
-
-id: ib-deal-questions
-topic: Interview questions
-front: What deals should you be ready to discuss?
-back:
-- An M&A deal in the news
-- An IPO or capital raise
-- A deal the interviewer's group has done
