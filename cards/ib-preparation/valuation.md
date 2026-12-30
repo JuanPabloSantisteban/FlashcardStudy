@@ -331,6 +331,16 @@ topic: M&A
 front: How do acquirers often choose between debt and equity?
 back: They use as much of the cheaper debt as they can, then fund the rest with equity.
 
+**They lean toward debt when:**
+- Cash flows are stable and current debt is low
+- Interest rates are low
+- They don't want to dilute shareholders or give up control
+
+**They lean toward equity when:**
+- They already have a lot of debt, or more would hurt their credit rating
+- Their stock is highly valued, so they issue fewer shares to pay the same price
+- The deal is very large or risky, and paying in stock shares that risk with the seller
+
 ===
 
 id: ib-all-stock-pe-rule
